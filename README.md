@@ -2,18 +2,18 @@
 
 在 `AI与谷歌` 里选一次节点，ChatGPT、Claude、Gemini、Google 和 YouTube 就共用这个出口。国内 AI 继续直连。
 
-**[🚀 一键导入小火箭 · 合并版](https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/Shadowrocket-Merged.conf)**　·　[查看配置](./Shadowrocket-Merged.conf)　·　[配置直链](https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/Shadowrocket-Merged.conf)　·　[切换到分开版](https://github.com/Aurivian11/shadowrocket-rules)
+**[🚀 一键导入小火箭 · 合并版](https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/%E5%90%88%E5%B9%B6%E7%89%88.conf)**　·　[查看配置](./%E5%90%88%E5%B9%B6%E7%89%88.conf)　·　[配置直链](https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/%E5%90%88%E5%B9%B6%E7%89%88.conf)　·　[切换到分开版](https://github.com/Aurivian11/shadowrocket-rules)
 
 ## 如何导入
 
 1. 先在 Shadowrocket 添加自己的节点或订阅。这份配置不提供节点。
-2. 在 iPhone 或 iPad 的 Safari 中点击上方「一键导入」，通过 LOWERTOP 跳转页打开 Shadowrocket。回到「配置」页，确认已选用 `Shadowrocket-Merged.conf`，将首页「全局路由」设为「配置」。
+2. 在 iPhone 或 iPad 的 Safari 中点击上方「一键导入」，通过 LOWERTOP 跳转页打开 Shadowrocket。回到「配置」页，确认已选用 `合并版.conf`，将首页「全局路由」设为「配置」。
 3. 打开代理分组，在 `AI与谷歌` 中选一个具体节点。保持 `PROXY` 时，整个分组都会跟随首页节点切换。
 
 如果浏览器没有唤起小火箭，在「配置」页点右上角「＋」，粘贴下面的地址下载。已导入旧版时，请重新下载主配置并更新远程规则集。两版各引用 33 份规则集和 3 份域名集。
 
 ```text
-https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/Shadowrocket-Merged.conf
+https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/%E5%90%88%E5%B9%B6%E7%89%88.conf
 ```
 
 <details>
@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/Shad
 按钮通过 [LOWERTOP 跳转页](https://github.com/LOWERTOP/Shadowrocket-First/blob/main/redirect.html) 打开小火箭。二维码直接使用下方的导入地址，不经过跳转页。
 
 ```text
-shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/Shadowrocket-Merged.conf
+shadowrocket://config/add/https://raw.githubusercontent.com/Aurivian11/shadowrocket-rules-merged/main/%E5%90%88%E5%B9%B6%E7%89%88.conf
 ```
 
 </details>
